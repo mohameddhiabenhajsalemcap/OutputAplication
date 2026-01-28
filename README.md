@@ -1,2 +1,2 @@
 # OutputAplication
-snake game written in C#
+snake game written in python
